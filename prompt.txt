@@ -1,0 +1,5 @@
+ create an html + Javascript game using kaboom.js
+ where a player is playing a strategy game
+ the objective of the game is to navigate the pain points of a business account receiveable department. Potential pain points are integhration and data flow issues, payment application and cash posting delays, dispute and decution managment, credit risk and collections inefficiency, reporting an analyticxs limitations, user expdrience & adoption, compliance & seucrity risks.
+ through out the game, the user will obtain the products offer by 'Billtrust" a company which offers account receiveable solutions. These products will help them overcome the pain points mentioned above. The products are: Cash Application, Collections, credit, eCommerce, Invocing, Payments, and Services.
+ The game should be a maze where teh ASWD buttons navigate you through the maze, but you must select the cooresponding products to overcome the 

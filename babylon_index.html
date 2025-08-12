@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Billtrust Product Game</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+      html, body { height: 100%; }
+      body { margin: 0; background: #f5f7fb; color: #0b1a27; font-family: Inter, system-ui, Segoe UI, Roboto, Arial, sans-serif; overflow: hidden; }
+      #renderCanvas { width: 100%; height: 100%; touch-action: none; display: block; }
+      .help { position: absolute; left: 12px; bottom: 12px; opacity: 0.9; font-size: 12px; background: #ffffff; border: 1px solid #e0e6f0; padding: 6px 8px; border-radius: 8px; box-shadow: 0 4px 10px rgba(17, 24, 39, 0.06); }
+      .help kbd { background: #e8eef8; padding: 2px 6px; border-radius: 6px; color: #0b1a27; border: 1px solid #d7dfec; }
+      .hud { position: absolute; top: 12px; left: 12px; font-size: 14px; background: #ffffff; border: 1px solid #e0e6f0; padding: 8px 10px; border-radius: 10px; color: #0b1a27; box-shadow: 0 6px 16px rgba(17, 24, 39, 0.08); }
+    </style>
+  </head>
+  <body>
+    <canvas id="renderCanvas"></canvas>
+    <div class="hud" id="hud">AR Health: 50 • Products: 0/7 • Pain Points Active: 8</div>
+    <div class="help">Move: <kbd>WASD</kbd>/<kbd>Arrows</kbd> • Run: <kbd>Shift</kbd> • Reshuffle: <kbd>R</kbd></div>
+    <script src="https://cdn.babylonjs.com/babylon.js"></script>
+    <script src="https://cdn.babylonjs.com/gui/babylon.gui.min.js"></script>
+    <script type="module" src="./babylon_game.js"></script>
+  </body>
+  </html>
+
+
